@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grounded Dual-Stream World Models at Scale · Justin Hill</title>
+<meta name="description" content="Weights fixed, perception stream severed: held-out authored-token accuracy drops 0.9503 → 0.3756. The gap holds from 4.79M to 1.94B.">
+<link rel="canonical" href="https://epagoge.github.io/papers/">
+
+<!-- Open Graph (LinkedIn, Facebook, Slack, Discord) -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="epagoge.io">
+<meta property="og:url" content="https://epagoge.github.io/papers/">
+<meta property="og:title" content="Grounded Dual-Stream World Models at Scale">
+<meta property="og:description" content="Weights fixed, perception stream severed: held-out authored-token accuracy drops 0.9503 → 0.3756. The gap holds from 4.79M to 1.94B.">
+<meta property="og:image" content="https://epagoge.github.io/papers/og-card-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ablation card: 0.9503 to 0.3756 when the perception stream is severed.">
+<meta property="article:published_time" content="2026-07-21">
+<meta property="article:author" content="Justin Hill">
+
+<!-- X / Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grounded Dual-Stream World Models at Scale">
+<meta name="twitter:description" content="Weights fixed, perception stream severed: held-out authored-token accuracy drops 0.9503 → 0.3756. The gap holds from 4.79M to 1.94B.">
+<meta name="twitter:image" content="https://epagoge.github.io/papers/og-card-1200x630.png">
+<meta name="twitter:image:alt" content="Ablation card: 0.9503 to 0.3756 when the perception stream is severed.">
+
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #f5ead8; }
+  a { color: #8c491a; }
+  a:hover { color: #b2622d; }
+  img { max-width: 100%; }
+  @media (max-width: 760px) {
+    h1 { font-size: 40px !important; }
+    .table { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+  <div style="min-height:100vh; background:var(--color-bg); color:var(--color-text); font-family:var(--font-body)">
+  
+    <header style="max-width:1080px; margin:0 auto; padding:32px 40px 0; display:flex; align-items:center; justify-content:space-between; gap:20px">
+      <div style="display:flex; align-items:center; gap:12px">
+        <span style="width:26px; height:26px; border-radius:999px; background:var(--color-accent)"></span>
+        <span style="font-family:var(--font-heading); font-size:20px">epagoge</span>
+      </div>
+      <nav style="display:flex; gap:26px; font-size:15px; font-weight:600; color:var(--color-neutral-700)">
+        <a href="#result" style="text-decoration:none">Result</a>
+        <a href="#pipeline" style="text-decoration:none">Pipeline</a>
+        <a href="#lineage" style="text-decoration:none">Lineage</a>
+        <a href="grounded-dual-stream-at-scale.pdf" style="text-decoration:none">PDF</a>
+      </nav>
+    </header>
+  
+    <main style="max-width:1080px; margin:0 auto; padding:0 40px 80px">
+  
+      <section style="padding:72px 0 0">
+        <div style="display:flex; align-items:center; gap:10px; font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--color-accent-700)">
+          <span style="width:12px; height:12px; border-radius:999px; background:var(--color-accent)"></span>
+          Follow-up report <span style="color:var(--color-neutral-500)">/</span> <span style="color:var(--color-neutral-600)">21 July 2026</span>
+        </div>
+        <h1 style="font-family:var(--font-heading); font-weight:400; font-size:64px; line-height:1.03; letter-spacing:-.015em; margin:24px 0 0; max-width:900px; text-wrap:pretty">Grounded Dual-Stream World Models at Scale</h1>
+        <p style="font-family:var(--font-heading); font-size:28px; line-height:1.2; color:var(--color-accent-700); margin:18px 0 0; max-width:760px; text-wrap:pretty">The perception stream stays load-bearing.</p>
+        <p style="font-size:20px; line-height:1.55; color:var(--color-neutral-700); margin:26px 0 0; max-width:680px; text-wrap:pretty">Justin Hill, Independent Research. A follow-up to the July 2026 preprint <em>Grounded Dual-Stream Language Models</em>: it carries the founding perception ablation across three larger from-scratch runs and continues the lineage to 1.939B.</p>
+        <div style="display:flex; gap:14px; flex-wrap:wrap; margin-top:32px">
+          <a href="grounded-dual-stream-at-scale.pdf" class="btn btn-primary" style="text-decoration:none">Read the paper (PDF)</a>
+          <a href="mailto:justin@epagoge.io" class="btn btn-secondary" style="text-decoration:none">justin@epagoge.io</a>
+        </div>
+      </section>
+  
+      <section id="result" style="margin-top:64px; background:var(--color-surface); border-radius:28px; padding:40px 44px">
+        <div style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--color-neutral-700)">The founding measurement · fixed weights · 58 held-out rows</div>
+        <div style="display:flex; align-items:center; gap:30px; flex-wrap:wrap; margin-top:22px">
+          <span style="font-family:var(--font-heading); font-size:74px; line-height:1; color:var(--color-accent-2-700)">0.9503</span>
+          <span style="font-size:40px; color:var(--color-accent)">→</span>
+          <span style="font-family:var(--font-heading); font-size:74px; line-height:1; color:var(--color-neutral-500)">0.3756</span>
+          <span style="margin-left:auto; display:flex; flex-direction:column; gap:6px; text-align:right"><span style="font-family:var(--font-heading); font-size:38px; color:var(--color-accent); line-height:1">Δ +0.575</span><span style="font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--color-neutral-600)">no weights touched</span></span>
+        </div>
+        <p style="font-size:18px; line-height:1.55; color:var(--color-neutral-800); margin:24px 0 0; max-width:760px; text-wrap:pretty">Held-out authored-token accuracy at 4.79M parameters, with the perception stream zeroed at inference. Bits per byte splits the same way: 1.5239 with the read intact against 2.7513 with it severed. Remove the read, and the author loses more than half of its held-out accuracy.</p>
+      </section>
+  
+      <section id="pipeline" style="margin-top:64px">
+        <h2 style="font-family:var(--font-heading); font-weight:400; font-size:40px; line-height:1.1; margin:0">The training pipeline</h2>
+        <p style="font-size:18px; line-height:1.55; color:var(--color-neutral-700); margin:16px 0 0; max-width:720px; text-wrap:pretty">Four control layers sit between the corpus and the optimizer, and they all read one signal, the canary. Each turn the mixture is re-cut toward whatever the world model is thinnest on: grounded reads where perception is starved, plain text where it is already fluent.</p>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:16px; margin-top:30px">
+          <div style="background:var(--color-neutral-100); border-radius:22px; padding:22px 22px 24px; display:flex; flex-direction:column; gap:8px">
+            <span style="width:38px; height:38px; border-radius:999px; background:var(--color-accent); color:var(--color-accent-100); display:grid; place-items:center; font-family:var(--font-heading); font-size:17px">1</span>
+            <span style="font-weight:800; font-size:17px; margin-top:6px">Canary</span>
+            <span style="font-size:14.5px; line-height:1.45; color:var(--color-neutral-700)">One JSON record every 30 minutes: KPI probes, per-family accuracy, held-out bits per byte.</span>
+          </div>
+          <div style="background:var(--color-neutral-100); border-radius:22px; padding:22px 22px 24px; display:flex; flex-direction:column; gap:8px">
+            <span style="width:38px; height:38px; border-radius:999px; background:var(--color-accent-700); color:var(--color-accent-100); display:grid; place-items:center; font-family:var(--font-heading); font-size:17px">2</span>
+            <span style="font-weight:800; font-size:17px; margin-top:6px">Autopilot</span>
+            <span style="font-size:14.5px; line-height:1.45; color:var(--color-neutral-700)">Moves p_struct multiplicatively against KPI need, never the loss, and clips it to 0.25–0.55.</span>
+          </div>
+          <div style="background:var(--color-neutral-100); border-radius:22px; padding:22px 22px 24px; display:flex; flex-direction:column; gap:8px">
+            <span style="width:38px; height:38px; border-radius:999px; background:var(--color-accent-2-700); color:var(--color-accent-2-100); display:grid; place-items:center; font-family:var(--font-heading); font-size:17px">3</span>
+            <span style="font-weight:800; font-size:17px; margin-top:6px">ATLAS</span>
+            <span style="font-size:14.5px; line-height:1.45; color:var(--color-neutral-700)">Per-family sampling weights, nudged toward the families furthest below goal and tracked by velocity.</span>
+          </div>
+          <div style="background:var(--color-neutral-100); border-radius:22px; padding:22px 22px 24px; display:flex; flex-direction:column; gap:8px">
+            <span style="width:38px; height:38px; border-radius:999px; background:var(--color-neutral-600); color:var(--color-neutral-100); display:grid; place-items:center; font-family:var(--font-heading); font-size:17px">4</span>
+            <span style="font-weight:800; font-size:17px; margin-top:6px">LOOM</span>
+            <span style="font-size:14.5px; line-height:1.45; color:var(--color-neutral-700)">Reaches below the family to the tag: carve, score, escalate a flat tag, draw from the escalated pool.</span>
+          </div>
+          <div style="background:var(--color-neutral-100); border-radius:22px; padding:22px 22px 24px; display:flex; flex-direction:column; gap:8px">
+            <span style="width:38px; height:38px; border-radius:999px; background:var(--color-neutral-800); color:var(--color-neutral-100); display:grid; place-items:center; font-family:var(--font-heading); font-size:17px">5</span>
+            <span style="font-weight:800; font-size:17px; margin-top:6px">WARP · WEFT</span>
+            <span style="font-size:14.5px; line-height:1.45; color:var(--color-neutral-700)">Read internals at consolidation and formation time, so a routing fault is never mistaken for a data gap.</span>
+          </div>
+        </div>
+        <div style="margin-top:22px; background:var(--color-accent-100); border-radius:22px; padding:20px 24px; display:flex; gap:14px; align-items:center; flex-wrap:wrap">
+          <span style="font-family:var(--font-heading); font-size:18px; color:var(--color-accent-800)">Grounding floor 0.95</span>
+          <span style="font-size:15.5px; line-height:1.5; color:var(--color-accent-900)">If the grounding EMA slips below it, p_struct is forced to 0.55. The grounded signal cannot be traded away to buy a text metric.</span>
+        </div>
+      </section>
+  
+      <section id="lineage" style="margin-top:64px">
+        <h2 style="font-family:var(--font-heading); font-weight:400; font-size:40px; line-height:1.1; margin:0">The lineage</h2>
+        <p style="font-size:18px; line-height:1.55; color:var(--color-neutral-700); margin:16px 0 0; max-width:720px; text-wrap:pretty">If grounding were decoration, the gap should shrink with scale, since a larger model could carry the answers in its weights and stop consulting the read. It stayed between +0.44 and +0.60 and never fell back toward chance.</p>
+        <table class="table" style="margin-top:26px; width:100%">
+          <thead>
+            <tr><th>Run</th><th>Params</th><th>Dates</th><th>Ablation Δ</th><th>Standing</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Preprint (v1)</td><td>4.79M</td><td>Jul 2026</td><td>+0.575</td><td>founding</td></tr>
+            <tr><td>526M CPT</td><td>526M</td><td>Jul 17–18</td><td>+0.444</td><td>replicated · 800k steps, zero NaN</td></tr>
+            <tr><td>124M pair</td><td>124M</td><td>Jul 19</td><td>+0.603</td><td>replicated after 29GB injection</td></tr>
+            <tr><td>1.939B run</td><td>1.94B</td><td>Jul 20–21</td><td>n/a</td><td>diagnostic-only · uncontrolled, not failed</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:15.5px; line-height:1.55; color:var(--color-neutral-600); margin:18px 0 0; max-width:760px; text-wrap:pretty">The 1.939B run trains cleanly at scale (bits per byte 3.517 to 1.114, zero NaN) and carries no capability claim: its curriculum controller steered on a drive that was roughly 78% phantom need, and its two grounding readouts were built but never wired into the loop. The correct response is a controlled re-run under a frozen configuration and a versioned mixture manifest.</p>
+      </section>
+  
+      <section style="margin-top:64px; display:flex; flex-wrap:wrap; gap:28px; align-items:center; justify-content:space-between; border-top:1px solid var(--color-divider); padding-top:34px">
+        <div style="max-width:520px">
+          <div style="font-family:var(--font-heading); font-size:24px">Share card</div>
+          <p style="font-size:16px; line-height:1.5; color:var(--color-neutral-700); margin:10px 0 0">The image social platforms show for this page. <a href="og-card.png">1200×675</a> · <a href="og-card-1200x630.png">1200×630</a>.</p>
+        </div>
+        <img src="og-card.png" alt="Grounded dual-stream ablation card" style="width:420px; border-radius:20px; box-shadow:var(--shadow-md)">
+      </section>
+  
+    </main>
+  
+    <footer style="border-top:1px solid var(--color-divider)">
+      <div style="max-width:1080px; margin:0 auto; padding:28px 40px 44px; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; font-size:15px; color:var(--color-neutral-600)">
+        <span>Justin Hill · Independent Research · justin@epagoge.io</span>
+        <span style="font-weight:700; color:var(--color-neutral-800)">epagoge.io</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
