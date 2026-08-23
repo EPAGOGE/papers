@@ -1,0 +1,455 @@
+[
+ {
+  "tone_hz": 75.0,
+  "n_obs": 12,
+  "observations": [
+   {
+    "i": 0,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1399,
+    "band_energy": {
+     "45.0": 156.6,
+     "60.0": 155.6,
+     "75.0": 63797.9,
+     "135.0": 555.5
+    }
+   },
+   {
+    "i": 1,
+    "transmitting": false,
+    "moved": true,
+    "samples": 1007,
+    "band_energy": {
+     "45.0": 2.4,
+     "60.0": 7.3,
+     "75.0": 12.0,
+     "135.0": 4.7
+    }
+   },
+   {
+    "i": 2,
+    "transmitting": true,
+    "moved": true,
+    "samples": 174,
+    "band_energy": {
+     "45.0": 12.6,
+     "60.0": 16.5,
+     "75.0": 71.4,
+     "135.0": 33.6
+    }
+   },
+   {
+    "i": 3,
+    "transmitting": false,
+    "moved": true,
+    "samples": 969,
+    "band_energy": {
+     "45.0": 2.1,
+     "60.0": 6.8,
+     "75.0": 6.3,
+     "135.0": 3.4
+    }
+   },
+   {
+    "i": 4,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1002,
+    "band_energy": {
+     "45.0": 990.8,
+     "60.0": 495.4,
+     "75.0": 51075.6,
+     "135.0": 745.2
+    }
+   },
+   {
+    "i": 5,
+    "transmitting": false,
+    "moved": true,
+    "samples": 975,
+    "band_energy": {
+     "45.0": 4.5,
+     "60.0": 1.6,
+     "75.0": 6.3,
+     "135.0": 7.7
+    }
+   },
+   {
+    "i": 6,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1301,
+    "band_energy": {
+     "45.0": 201.4,
+     "60.0": 286.8,
+     "75.0": 72080.6,
+     "135.0": 197.7
+    }
+   },
+   {
+    "i": 7,
+    "transmitting": false,
+    "moved": true,
+    "samples": 988,
+    "band_energy": {
+     "45.0": 2.3,
+     "60.0": 4.4,
+     "75.0": 6.1,
+     "135.0": 12.0
+    }
+   },
+   {
+    "i": 8,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1216,
+    "band_energy": {
+     "45.0": 205.9,
+     "60.0": 419.0,
+     "75.0": 16860.8,
+     "135.0": 677.8
+    }
+   },
+   {
+    "i": 9,
+    "transmitting": false,
+    "moved": true,
+    "samples": 1309,
+    "band_energy": {
+     "45.0": 3.3,
+     "60.0": 4.7,
+     "75.0": 8.8,
+     "135.0": 13.7
+    }
+   },
+   {
+    "i": 10,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1207,
+    "band_energy": {
+     "45.0": 688.0,
+     "60.0": 214.4,
+     "75.0": 271291.0,
+     "135.0": 195.7
+    }
+   },
+   {
+    "i": 11,
+    "transmitting": false,
+    "moved": true,
+    "samples": 996,
+    "band_energy": {
+     "45.0": 3.0,
+     "60.0": 5.8,
+     "75.0": 6.8,
+     "135.0": 9.8
+    }
+   }
+  ],
+  "all_transmitted": true
+ },
+ {
+  "tone_hz": 75.0,
+  "n_obs": 12,
+  "observations": [
+   {
+    "i": 0,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1381,
+    "band_energy": {
+     "45.0": 689.2,
+     "60.0": 124.8,
+     "75.0": 365227.8,
+     "135.0": 328.7
+    }
+   },
+   {
+    "i": 1,
+    "transmitting": false,
+    "moved": true,
+    "samples": 994,
+    "band_energy": {
+     "45.0": 2.1,
+     "60.0": 3.0,
+     "75.0": 1.7,
+     "135.0": 3.8
+    }
+   },
+   {
+    "i": 2,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1220,
+    "band_energy": {
+     "45.0": 343.2,
+     "60.0": 234.9,
+     "75.0": 114928.3,
+     "135.0": 561.1
+    }
+   },
+   {
+    "i": 3,
+    "transmitting": false,
+    "moved": true,
+    "samples": 986,
+    "band_energy": {
+     "45.0": 1.6,
+     "60.0": 0.9,
+     "75.0": 8.4,
+     "135.0": 5.0
+    }
+   },
+   {
+    "i": 4,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1208,
+    "band_energy": {
+     "45.0": 280.6,
+     "60.0": 289.4,
+     "75.0": 53524.8,
+     "135.0": 531.5
+    }
+   },
+   {
+    "i": 5,
+    "transmitting": false,
+    "moved": true,
+    "samples": 992,
+    "band_energy": {
+     "45.0": 2.9,
+     "60.0": 4.5,
+     "75.0": 3.3,
+     "135.0": 6.4
+    }
+   },
+   {
+    "i": 6,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1232,
+    "band_energy": {
+     "45.0": 346.7,
+     "60.0": 225.8,
+     "75.0": 235295.6,
+     "135.0": 366.2
+    }
+   },
+   {
+    "i": 7,
+    "transmitting": false,
+    "moved": true,
+    "samples": 988,
+    "band_energy": {
+     "45.0": 3.2,
+     "60.0": 2.9,
+     "75.0": 7.2,
+     "135.0": 3.6
+    }
+   },
+   {
+    "i": 8,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1296,
+    "band_energy": {
+     "45.0": 233.9,
+     "60.0": 102.6,
+     "75.0": 95644.8,
+     "135.0": 414.0
+    }
+   },
+   {
+    "i": 9,
+    "transmitting": false,
+    "moved": true,
+    "samples": 988,
+    "band_energy": {
+     "45.0": 10.7,
+     "60.0": 3.8,
+     "75.0": 10.2,
+     "135.0": 6.6
+    }
+   },
+   {
+    "i": 10,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1260,
+    "band_energy": {
+     "45.0": 310.8,
+     "60.0": 223.8,
+     "75.0": 46684.3,
+     "135.0": 81.5
+    }
+   },
+   {
+    "i": 11,
+    "transmitting": false,
+    "moved": true,
+    "samples": 984,
+    "band_energy": {
+     "45.0": 5.0,
+     "60.0": 2.4,
+     "75.0": 8.2,
+     "135.0": 2.0
+    }
+   }
+  ],
+  "all_transmitted": true
+ },
+ {
+  "tone_hz": 75.0,
+  "n_obs": 12,
+  "observations": [
+   {
+    "i": 0,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1247,
+    "band_energy": {
+     "45.0": 168.0,
+     "60.0": 313.6,
+     "75.0": 359369.7,
+     "135.0": 313.2
+    }
+   },
+   {
+    "i": 1,
+    "transmitting": false,
+    "moved": true,
+    "samples": 988,
+    "band_energy": {
+     "45.0": 1.2,
+     "60.0": 5.5,
+     "75.0": 2.5,
+     "135.0": 2.8
+    }
+   },
+   {
+    "i": 2,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1247,
+    "band_energy": {
+     "45.0": 258.6,
+     "60.0": 240.5,
+     "75.0": 47624.3,
+     "135.0": 766.7
+    }
+   },
+   {
+    "i": 3,
+    "transmitting": false,
+    "moved": true,
+    "samples": 988,
+    "band_energy": {
+     "45.0": 1.8,
+     "60.0": 4.8,
+     "75.0": 2.7,
+     "135.0": 4.2
+    }
+   },
+   {
+    "i": 4,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1228,
+    "band_energy": {
+     "45.0": 190.6,
+     "60.0": 347.6,
+     "75.0": 74640.9,
+     "135.0": 451.7
+    }
+   },
+   {
+    "i": 5,
+    "transmitting": false,
+    "moved": true,
+    "samples": 984,
+    "band_energy": {
+     "45.0": 8.9,
+     "60.0": 1.4,
+     "75.0": 12.6,
+     "135.0": 7.1
+    }
+   },
+   {
+    "i": 6,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1340,
+    "band_energy": {
+     "45.0": 147.8,
+     "60.0": 226.6,
+     "75.0": 57868.5,
+     "135.0": 765.4
+    }
+   },
+   {
+    "i": 7,
+    "transmitting": false,
+    "moved": true,
+    "samples": 977,
+    "band_energy": {
+     "45.0": 3.8,
+     "60.0": 6.4,
+     "75.0": 4.0,
+     "135.0": 4.9
+    }
+   },
+   {
+    "i": 8,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1380,
+    "band_energy": {
+     "45.0": 188.4,
+     "60.0": 217.6,
+     "75.0": 74454.3,
+     "135.0": 319.5
+    }
+   },
+   {
+    "i": 9,
+    "transmitting": false,
+    "moved": true,
+    "samples": 1005,
+    "band_energy": {
+     "45.0": 3.3,
+     "60.0": 4.1,
+     "75.0": 9.4,
+     "135.0": 1.5
+    }
+   },
+   {
+    "i": 10,
+    "transmitting": true,
+    "moved": true,
+    "samples": 1273,
+    "band_energy": {
+     "45.0": 85.4,
+     "60.0": 160.1,
+     "75.0": 8375.0,
+     "135.0": 415.4
+    }
+   },
+   {
+    "i": 11,
+    "transmitting": false,
+    "moved": true,
+    "samples": 989,
+    "band_energy": {
+     "45.0": 6.6,
+     "60.0": 3.2,
+     "75.0": 3.7,
+     "135.0": 10.2
+    }
+   }
+  ],
+  "all_transmitted": true
+ }
+]

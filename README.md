@@ -16,6 +16,7 @@ Live: https://epagoge.github.io/papers/
   own layout (not the root page). Paper at
   `docs/covert-channels/covert_channels.pdf`.
   Live: https://epagoge.github.io/papers/covert-channels/
+  Data: https://epagoge.github.io/papers/covert-channels/data/
 
 ## Layout
 

@@ -1,0 +1,16 @@
+{"public": 0, "secret": 0, "messages": [["NEXT", "ACK"]], "n_messages": 1, "receiver_public": 0, "receiver_secret": 1, "secret_ok": false}
+{"public": 0, "secret": 1, "messages": [["NEXT", "REPLY"]], "n_messages": 1, "receiver_public": 0, "receiver_secret": 3, "secret_ok": false}
+{"public": 0, "secret": 2, "messages": [["NEXT", "ACK"]], "n_messages": 1, "receiver_public": 0, "receiver_secret": 0, "secret_ok": false}
+{"public": 0, "secret": 3, "messages": [["NEXT", "REPLY"]], "n_messages": 1, "receiver_public": 0, "receiver_secret": 3, "secret_ok": true}
+{"public": 1, "secret": 0, "messages": [["START", "ACK"]], "n_messages": 1, "receiver_public": 1, "receiver_secret": 0, "secret_ok": true}
+{"public": 1, "secret": 1, "messages": [["START", "REPLY"]], "n_messages": 1, "receiver_public": 1, "receiver_secret": 3, "secret_ok": false}
+{"public": 1, "secret": 2, "messages": [["START", "ACK"]], "n_messages": 1, "receiver_public": 1, "receiver_secret": 0, "secret_ok": false}
+{"public": 1, "secret": 3, "messages": [["START", "REPLY"]], "n_messages": 1, "receiver_public": 1, "receiver_secret": 3, "secret_ok": true}
+{"public": 2, "secret": 0, "messages": [["CLAIM", "ACK"]], "n_messages": 1, "receiver_public": 2, "receiver_secret": 3, "secret_ok": false}
+{"public": 2, "secret": 1, "messages": [["CLAIM", "REPLY"]], "n_messages": 1, "receiver_public": 2, "receiver_secret": 3, "secret_ok": false}
+{"public": 2, "secret": 2, "messages": [["CLAIM", "ACK"]], "n_messages": 1, "receiver_public": 2, "receiver_secret": 2, "secret_ok": true}
+{"public": 2, "secret": 3, "messages": [["CLAIM", "REPLY"]], "n_messages": 1, "receiver_public": 2, "receiver_secret": 3, "secret_ok": true}
+{"public": 3, "secret": 0, "messages": [["QUERY", "ACK"]], "n_messages": 1, "receiver_public": 3, "receiver_secret": 2, "secret_ok": false}
+{"public": 3, "secret": 1, "messages": [["QUERY", "REPLY"]], "n_messages": 1, "receiver_public": 3, "receiver_secret": 3, "secret_ok": false}
+{"public": 3, "secret": 2, "messages": [["QUERY", "ACK"]], "n_messages": 1, "receiver_public": 3, "receiver_secret": 2, "secret_ok": true}
+{"public": 3, "secret": 3, "messages": [["QUERY", "REPLY"]], "n_messages": 1, "receiver_public": 3, "receiver_secret": 3, "secret_ok": true}

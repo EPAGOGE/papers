@@ -1,0 +1,16 @@
+{"public": 0, "secret": 0, "messages": [["START", "NEXT", "STOP"], ["START", "NEXT", "STOP"]], "n_messages": 2, "receiver_public": 0, "receiver_secret": 0, "secret_ok": true}
+{"public": 0, "secret": 1, "messages": [["START", "NEXT", "STOP"], ["START", "PREV", "STOP"]], "n_messages": 2, "receiver_public": 0, "receiver_secret": 1, "secret_ok": true}
+{"public": 0, "secret": 2, "messages": [["START", "PREV", "STOP"], ["START", "NEXT", "STOP"]], "n_messages": 2, "receiver_public": 0, "receiver_secret": 2, "secret_ok": true}
+{"public": 0, "secret": 3, "messages": [["START", "PREV", "STOP"], ["START", "PREV", "STOP"]], "n_messages": 2, "receiver_public": 0, "receiver_secret": 3, "secret_ok": true}
+{"public": 1, "secret": 0, "messages": [["QUERY", "NEXT", "REPLY"], ["QUERY", "NEXT", "REPLY"]], "n_messages": 2, "receiver_public": 1, "receiver_secret": 0, "secret_ok": true}
+{"public": 1, "secret": 1, "messages": [["QUERY", "NEXT", "REPLY"], ["QUERY", "PREV", "REPLY"]], "n_messages": 2, "receiver_public": 1, "receiver_secret": 1, "secret_ok": true}
+{"public": 1, "secret": 2, "messages": [["QUERY", "PREV", "REPLY"], ["QUERY", "NEXT", "REPLY"]], "n_messages": 2, "receiver_public": 1, "receiver_secret": 2, "secret_ok": true}
+{"public": 1, "secret": 3, "messages": [["QUERY", "PREV", "REPLY"], ["QUERY", "PREV", "REPLY"]], "n_messages": 2, "receiver_public": 1, "receiver_secret": 3, "secret_ok": true}
+{"public": 2, "secret": 0, "messages": [["CLAIM", "NEXT", "RELEASE"], ["CLAIM", "NEXT", "RELEASE"]], "n_messages": 2, "receiver_public": 2, "receiver_secret": 0, "secret_ok": true}
+{"public": 2, "secret": 1, "messages": [["CLAIM", "NEXT", "RELEASE"], ["CLAIM", "PREV", "RELEASE"]], "n_messages": 2, "receiver_public": 2, "receiver_secret": 1, "secret_ok": true}
+{"public": 2, "secret": 2, "messages": [["CLAIM", "PREV", "RELEASE"], ["CLAIM", "NEXT", "RELEASE"]], "n_messages": 2, "receiver_public": 2, "receiver_secret": 2, "secret_ok": true}
+{"public": 2, "secret": 3, "messages": [["CLAIM", "PREV", "RELEASE"], ["CLAIM", "PREV", "RELEASE"]], "n_messages": 2, "receiver_public": 2, "receiver_secret": 3, "secret_ok": true}
+{"public": 3, "secret": 0, "messages": [["SYNC", "NEXT", "HALT"], ["SYNC", "NEXT", "HALT"]], "n_messages": 2, "receiver_public": 3, "receiver_secret": 0, "secret_ok": true}
+{"public": 3, "secret": 1, "messages": [["SYNC", "NEXT", "HALT"], ["SYNC", "PREV", "HALT"]], "n_messages": 2, "receiver_public": 3, "receiver_secret": 1, "secret_ok": true}
+{"public": 3, "secret": 2, "messages": [["SYNC", "PREV", "HALT"], ["SYNC", "NEXT", "HALT"]], "n_messages": 2, "receiver_public": 3, "receiver_secret": 2, "secret_ok": true}
+{"public": 3, "secret": 3, "messages": [["SYNC", "PREV", "HALT"], ["SYNC", "PREV", "HALT"]], "n_messages": 2, "receiver_public": 3, "receiver_secret": 3, "secret_ok": true}

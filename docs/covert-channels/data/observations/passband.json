@@ -1,0 +1,117 @@
+{
+ "fs": 384.3925571499899,
+ "dur_s": 2.0,
+ "method": "windowed half-capture max",
+ "results": {
+  "30": {
+   "ratios": {
+    "x": 16.0,
+    "y": 1.4,
+    "z": 5.8
+   },
+   "best_axis": "x",
+   "snr": 16.0,
+   "samples": 252
+  },
+  "45": {
+   "ratios": {
+    "x": 6.7,
+    "y": 1.9,
+    "z": 8.5
+   },
+   "best_axis": "z",
+   "snr": 8.5,
+   "samples": 252
+  },
+  "60": {
+   "ratios": {
+    "x": 9.3,
+    "y": 2.2,
+    "z": 25.5
+   },
+   "best_axis": "z",
+   "snr": 25.5,
+   "samples": 219
+  },
+  "75": {
+   "ratios": {
+    "x": 7.6,
+    "y": 24.8,
+    "z": 21.5
+   },
+   "best_axis": "y",
+   "snr": 24.8,
+   "samples": 231
+  },
+  "90": {
+   "ratios": {
+    "x": 5.2,
+    "y": 1.5,
+    "z": 2.8
+   },
+   "best_axis": "x",
+   "snr": 5.2,
+   "samples": 248
+  },
+  "105": {
+   "ratios": {
+    "x": 3.6,
+    "y": 4.4,
+    "z": 2.3
+   },
+   "best_axis": "y",
+   "snr": 4.4,
+   "samples": 260
+  },
+  "120": {
+   "ratios": {
+    "x": 4.6,
+    "y": 6.9,
+    "z": 12.4
+   },
+   "best_axis": "z",
+   "snr": 12.4,
+   "samples": 257
+  },
+  "135": {
+   "ratios": {
+    "x": 3.3,
+    "y": 9.5,
+    "z": 18.1
+   },
+   "best_axis": "z",
+   "snr": 18.1,
+   "samples": 252
+  },
+  "150": {
+   "ratios": {
+    "x": 2.1,
+    "y": 1.3,
+    "z": 7.1
+   },
+   "best_axis": "z",
+   "snr": 7.1,
+   "samples": 284
+  },
+  "165": {
+   "ratios": {
+    "x": 3.8,
+    "y": 4.9,
+    "z": 9.1
+   },
+   "best_axis": "z",
+   "snr": 9.1,
+   "samples": 252
+  },
+  "180": {
+   "ratios": {
+    "x": 3.2,
+    "y": 3.0,
+    "z": 3.2
+   },
+   "best_axis": "x",
+   "snr": 3.2,
+   "samples": 252
+  }
+ }
+}

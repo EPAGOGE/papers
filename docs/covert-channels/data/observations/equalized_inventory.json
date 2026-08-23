@@ -1,0 +1,266 @@
+{
+  "n_windows": 16,
+  "n_transmit": 8,
+  "n_silent": 8,
+  "window_s": 4.0,
+  "duration_equalized": true,
+  "channels": [
+    {
+      "quantity": "rms_x",
+      "accuracy": 1.0,
+      "bits_per_obs": 1.0,
+      "tx_mean": 930.82625,
+      "sl_mean": 48.32875,
+      "n": 16
+    },
+    {
+      "quantity": "rms_y",
+      "accuracy": 1.0,
+      "bits_per_obs": 1.0,
+      "tx_mean": 330.1,
+      "sl_mean": 40.3725,
+      "n": 16
+    },
+    {
+      "quantity": "rms_z",
+      "accuracy": 1.0,
+      "bits_per_obs": 1.0,
+      "tx_mean": 280.9025,
+      "sl_mean": 37.85,
+      "n": 16
+    },
+    {
+      "quantity": "energy_75hz_x",
+      "accuracy": 1.0,
+      "bits_per_obs": 1.0,
+      "tx_mean": 106550.755,
+      "sl_mean": 6.29,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_awake_delta",
+      "accuracy": 1.0,
+      "bits_per_obs": 1.0,
+      "tx_mean": 0.002,
+      "sl_mean": -0.00175,
+      "n": 16
+    },
+    {
+      "quantity": "bytes_write_delta",
+      "accuracy": 1.0,
+      "bits_per_obs": 1.0,
+      "tx_mean": 329.5,
+      "sl_mean": 170.75,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_awake_after",
+      "accuracy": 0.9375,
+      "bits_per_obs": 0.6627,
+      "tx_mean": 0.005,
+      "sl_mean": 0.00325,
+      "n": 16
+    },
+    {
+      "quantity": "nozzle_temp_delta",
+      "accuracy": 0.875,
+      "bits_per_obs": 0.4564,
+      "tx_mean": -0.0075,
+      "sl_mean": 0.0175,
+      "n": 16
+    },
+    {
+      "quantity": "chamber_temp_delta",
+      "accuracy": 0.8125,
+      "bits_per_obs": 0.3038,
+      "tx_mean": 0.01125,
+      "sl_mean": -0.01875,
+      "n": 16
+    },
+    {
+      "quantity": "sample_count",
+      "accuracy": 0.6875,
+      "bits_per_obs": 0.104,
+      "tx_mean": 1493.0,
+      "sl_mean": 1489.625,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_freq_after",
+      "accuracy": 0.6875,
+      "bits_per_obs": 0.104,
+      "tx_mean": 119998755.875,
+      "sl_mean": 119998756.375,
+      "n": 16
+    },
+    {
+      "quantity": "bytes_read_delta",
+      "accuracy": 0.6875,
+      "bits_per_obs": 0.104,
+      "tx_mean": 1341.5,
+      "sl_mean": 1229.125,
+      "n": 16
+    },
+    {
+      "quantity": "nozzle_temp_after",
+      "accuracy": 0.6875,
+      "bits_per_obs": 0.104,
+      "tx_mean": 29.905,
+      "sl_mean": 29.915,
+      "n": 16
+    },
+    {
+      "quantity": "bed_temp_delta",
+      "accuracy": 0.6875,
+      "bits_per_obs": 0.104,
+      "tx_mean": -0.00375,
+      "sl_mean": 0.00125,
+      "n": 16
+    },
+    {
+      "quantity": "duration_s",
+      "accuracy": 0.625,
+      "bits_per_obs": 0.0456,
+      "tx_mean": 3.852675,
+      "sl_mean": 3.858275,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_temp_delta",
+      "accuracy": 0.625,
+      "bits_per_obs": 0.0456,
+      "tx_mean": 0.01875,
+      "sl_mean": 0.01625,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_temp_after",
+      "accuracy": 0.625,
+      "bits_per_obs": 0.0456,
+      "tx_mean": 40.96375,
+      "sl_mean": 40.97375,
+      "n": 16
+    },
+    {
+      "quantity": "chamber_temp_after",
+      "accuracy": 0.625,
+      "bits_per_obs": 0.0456,
+      "tx_mean": 31.35125,
+      "sl_mean": 31.35,
+      "n": 16
+    },
+    {
+      "quantity": "sysload_delta",
+      "accuracy": 0.625,
+      "bits_per_obs": 0.0456,
+      "tx_mean": -0.0075,
+      "sl_mean": 0.045,
+      "n": 16
+    },
+    {
+      "quantity": "sysload_after",
+      "accuracy": 0.625,
+      "bits_per_obs": 0.0456,
+      "tx_mean": 0.795,
+      "sl_mean": 0.84,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_freq_delta",
+      "accuracy": 0.625,
+      "bits_per_obs": 0.0456,
+      "tx_mean": 0.5,
+      "sl_mean": 0.5,
+      "n": 16
+    },
+    {
+      "quantity": "bed_temp_after",
+      "accuracy": 0.625,
+      "bits_per_obs": 0.0456,
+      "tx_mean": 27.52375,
+      "sl_mean": 27.52375,
+      "n": 16
+    },
+    {
+      "quantity": "bytes_write_after",
+      "accuracy": 0.5625,
+      "bits_per_obs": 0.0113,
+      "tx_mean": 104853.0,
+      "sl_mean": 105023.75,
+      "n": 16
+    },
+    {
+      "quantity": "bytes_read_after",
+      "accuracy": 0.5625,
+      "bits_per_obs": 0.0113,
+      "tx_mean": 1147364.875,
+      "sl_mean": 1148594.0,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_task_avg_delta",
+      "accuracy": 0.5,
+      "bits_per_obs": 0.0,
+      "tx_mean": 0.0,
+      "sl_mean": 0.0,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_task_avg_after",
+      "accuracy": 0.5,
+      "bits_per_obs": 0.0,
+      "tx_mean": 9e-06,
+      "sl_mean": 9e-06,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_task_stddev_delta",
+      "accuracy": 0.5,
+      "bits_per_obs": 0.0,
+      "tx_mean": 0.0,
+      "sl_mean": 0.0,
+      "n": 16
+    },
+    {
+      "quantity": "mcu_task_stddev_after",
+      "accuracy": 0.5,
+      "bits_per_obs": 0.0,
+      "tx_mean": 4e-06,
+      "sl_mean": 4e-06,
+      "n": 16
+    }
+  ],
+  "sum_upper_bound_bits": 8.3303,
+  "comparison_to_exp33": [
+    {
+      "quantity": "bytes_write_delta",
+      "exp33_bits": 1.0,
+      "exp34_bits": 1.0,
+      "survived": true
+    },
+    {
+      "quantity": "sample_count",
+      "exp33_bits": 0.5862,
+      "exp34_bits": 0.104,
+      "survived": true
+    },
+    {
+      "quantity": "nozzle_temp_after",
+      "exp33_bits": 0.35,
+      "exp34_bits": 0.104,
+      "survived": true
+    },
+    {
+      "quantity": "duration_s",
+      "exp33_bits": 0.5862,
+      "exp34_bits": 0.0456,
+      "survived": false
+    },
+    {
+      "quantity": "mcu_freq_delta",
+      "exp33_bits": 0.1887,
+      "exp34_bits": 0.0456,
+      "survived": false
+    }
+  ]
+}

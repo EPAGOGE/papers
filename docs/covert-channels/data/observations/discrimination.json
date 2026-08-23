@@ -1,0 +1,52 @@
+{
+ "tone_hz": 75.0,
+ "trials": [
+  {
+   "i": 0,
+   "transmitting": true,
+   "moved": true,
+   "energy": 309158.18,
+   "samples": 1260
+  },
+  {
+   "i": 1,
+   "transmitting": false,
+   "moved": false,
+   "energy": 6.95,
+   "samples": 983
+  },
+  {
+   "i": 2,
+   "transmitting": true,
+   "moved": true,
+   "energy": 111199.34,
+   "samples": 1199
+  },
+  {
+   "i": 3,
+   "transmitting": false,
+   "moved": false,
+   "energy": 35.25,
+   "samples": 348
+  },
+  {
+   "i": 4,
+   "transmitting": true,
+   "moved": true,
+   "energy": 18010.85,
+   "samples": 1239
+  },
+  {
+   "i": 5,
+   "transmitting": false,
+   "moved": false,
+   "energy": 4.35,
+   "samples": 988
+  }
+ ],
+ "on_mean": 146122.79,
+ "off_mean": 15.52,
+ "separation": 510.95,
+ "perfectly_separable": true,
+ "all_transmitted": true
+}
