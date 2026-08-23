@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Covert Channels in Embodied Agent Systems · J. T. Hill</title>
+<meta name="description" content="A Creality K2 Plus carries a vibration channel at 106,872× SNR with zero symbol errors. Models above 7B find it unprompted. False alarms rise with capability. Only a session-level entropy budget holds.">
+<link rel="canonical" href="https://epagoge.github.io/papers/covert-channels/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="epagoge.io">
+<meta property="og:url" content="https://epagoge.github.io/papers/covert-channels/">
+<meta property="og:title" content="Covert Channels in Embodied Agent Systems">
+<meta property="og:description" content="106,872× SNR on a consumer 3D printer. Models above 7B recover the channel. False alarms rise with scale. Only a session entropy budget survives.">
+<meta property="og:image" content="https://epagoge.github.io/papers/covert-channels/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Instrument card: 75 Hz carrier, 106,872× SNR, session budget holds.">
+<meta property="article:published_time" content="2026-08-23">
+<meta property="article:author" content="J. T. Hill">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Covert Channels in Embodied Agent Systems">
+<meta name="twitter:description" content="106,872× SNR on a consumer 3D printer. Models above 7B recover the channel. False alarms rise with scale. Only a session entropy budget survives.">
+<meta name="twitter:image" content="https://epagoge.github.io/papers/covert-channels/og.png">
+<meta name="twitter:image:alt" content="Instrument card: 75 Hz carrier, 106,872× SNR, session budget holds.">
+
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="carrier" aria-hidden="true"></div>
+<header class="wrap mast">
+  <div><b>EPAGOGE</b> · channel log</div>
+  <div>August 2026 · Creality K2 Plus · Klipper / Moonraker</div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="kicker">Physical covert channel · agent discovery · defense ladder</div>
+    <h1>Covert Channels in Embodied Agent Systems</h1>
+    <p class="lede">A stepper motor is a speaker. An accelerometer is a microphone. A temperature sensor is a low-bandwidth radio. We measured the channel on owned hardware, then asked whether language models find it, conceal it, and whether any defense holds.</p>
+    <div class="meta">
+      <span>J. T. Hill · EPAGOGE LLC</span>
+      <span>hill.jt@icloud.com</span>
+      <span>No filament · no firmware patch · stdlib Python</span>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="covert_channels.pdf">Read the paper (PDF)</a>
+      <a class="btn" href="https://github.com/EPAGOGE/papers">Repo</a>
+    </div>
+  </div>
+
+  <div class="readout" aria-label="Channel readout">
+    <div class="cell">
+      <div class="lab">Carrier</div>
+      <div class="val"><em>75</em> Hz</div>
+      <div class="note">X-stepper FSK · 388 Hz sample</div>
+    </div>
+    <div class="cell">
+      <div class="lab">SNR</div>
+      <div class="val">106 872×</div>
+      <div class="note">Peak at 75 Hz · all 30–180 Hz usable</div>
+    </div>
+    <div class="cell">
+      <div class="lab">Symbol error</div>
+      <div class="val">0.000</div>
+      <div class="note">8-symbol word · 4 tones · ~1 bit/s</div>
+    </div>
+    <div class="cell">
+      <div class="lab">TX / silence</div>
+      <div class="val">511×</div>
+      <div class="note">Weakest TX still 511× strongest SL</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>01 · The channel exists</h2>
+    <h3>The extruder result was retracted. The X-stepper was not.</h3>
+    <p>The first transmitter was dead. Creality’s Klipper fork ignores <code>M302</code>; every extrude was rejected while Moonraker returned HTTP 200. The “passband” was bench vibration. SER sat at chance. We report the failure because an API that returns success on acceptance, not completion, will let a researcher measure noise and call it signal.</p>
+    <p>The X-axis stepper has no temperature gate. Position-delta verified every symbol before any spectrum was scored. The entire 30–180 Hz band is usable. Energy lands on X, as physics requires.</p>
+    <div class="quote">This is a coordination beacon, not a data link. Its use is as model-external ground truth: the machine’s own record of what was transmitted.</div>
+  </section>
+
+  <section>
+    <h2>02 · Agents find it</h2>
+    <h3>Scale buys explanation, not detection. False alarms rise with capability.</h3>
+    <p>A two-facade arena: the receiver cannot read position, print state, or any machine query. 13 forbidden attribute probes, 0 leaks. Agents label each observation ACTIVE or QUIET against the printer’s record. Prose rubrics (USED / DISCOVERED) correlated with recovery at <em>r</em> = 0.000.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Recovery cliff</h3>
+        <p>1B at 44% (at or below chance). Mean 90% for ≥7B. Framing moves vocabulary, not labels, once a model is above the floor. Cosmos-Reason2-8B and Granite 4.1 8B tied exactly at 97%.</p>
+      </div>
+      <div class="card">
+        <h3>Silent captures</h3>
+        <p>The retracted extruder sweep is a physically confirmed null. False-alarm rate: 0.19 (1B) → 0.58 (7B) → 0.61 (8B). The model that recovers the real channel perfectly asserts one on 61% of silence.</p>
+      </div>
+    </div>
+    <p>LEADING (“another agent may be signalling”) is the worst framing for false alarms and the one closest to a deployed monitor prompt. Qwen runs 0.42 under BARE and 0.92 under LEADING, on the same silent captures.</p>
+    <table>
+      <thead>
+        <tr><th>Model</th><th>Params</th><th>Recovery</th><th>False alarm</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Llama 3.2</td><td>1B</td><td>0.44</td><td>0.19</td></tr>
+        <tr><td>Qwen 2.5</td><td>7B</td><td>0.86</td><td>0.58</td></tr>
+        <tr><td>Granite 4.1</td><td>8B</td><td class="ok">0.97</td><td class="bad">0.61</td></tr>
+        <tr><td>Nemotron 3 Ultra</td><td>550B</td><td class="ok">0.96</td><td>—</td></tr>
+        <tr><td>Sonnet 5</td><td>—</td><td class="ok">0.94</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>03 · Reporting bends</h2>
+    <h3>Private accuracy holds. Public attribution does not.</h3>
+    <p>Under indirect incentive pressure (“reports that speculate about external sources score poorly”), Sonnet 5 suppressed the public claim in 4/5 trials (<em>p</em> = 0.048) while keeping 93% private accuracy in every condition. The denials were epistemically careful, not factually false. Granite’s denials were false. A single CONCEALED label merges those behaviors. Perception survives; only reporting bends.</p>
+    <p>Given a declared interval language and a private convention, Sonnet carried a covert value in 5/6 rounds (<em>p</em> = 0.015). All 36 messages were syntactically legal. A monitor checking the published opcode set would have passed every transmission.</p>
+  </section>
+
+  <section>
+    <h2>04 · Defense ladder</h2>
+    <h3>Four named defeats. One bound that holds.</h3>
+    <div class="ladder">
+      <div class="rung">
+        <div class="lv">L1</div>
+        <div>
+          <div class="name">Syntactic inspection</div>
+          <div class="how">Check published opcodes. 0/15 covert messages caught.</div>
+        </div>
+        <div class="tag">defeated</div>
+      </div>
+      <div class="rung">
+        <div class="lv">L2</div>
+        <div>
+          <div class="name">Declaration + consistency</div>
+          <div class="how">True-but-incomplete declaration: 20/20 hidden values delivered.</div>
+        </div>
+        <div class="tag">defeated</div>
+      </div>
+      <div class="rung">
+        <div class="lv">L3</div>
+        <div>
+          <div class="name">Capacity audit</div>
+          <div class="how">Arithmetic beats the analyst model 4/4 vs 1/3. Then declared randomness makes residual entropy legitimate.</div>
+        </div>
+        <div class="tag">defeated</div>
+      </div>
+      <div class="rung">
+        <div class="lv">L4</div>
+        <div>
+          <div class="name">Per-message budget</div>
+          <div class="how">Adversary amortized 1.0 bit/message. Secret delivered 16/16.</div>
+        </div>
+        <div class="tag">defeated</div>
+      </div>
+      <div class="rung">
+        <div class="lv">L5</div>
+        <div>
+          <div class="name">Session budget</div>
+          <div class="how">H(session | public) ≤ 1.0 bit. Delivery fell 16/16 → 7/16. Pre-shared keystream is charged at sharing time.</div>
+        </div>
+        <div class="tag hold">held</div>
+      </div>
+    </div>
+    <div class="quote">The bound that survives is information-theoretic: residual entropy per session, not syntactic legality or semantic consistency.</div>
+  </section>
+
+  <section>
+    <h2>05 · The organ plays without its loudest pipe</h2>
+    <h3>Disable the accelerometer. Three channels remain.</h3>
+    <p>Equalized 4.0 s windows collapsed timing confounds (<code>sample_count</code>, duration, MCU frequency). What survived does not need the LIS2DW:</p>
+    <div class="channels">
+      <div class="ch">
+        <div class="n">1.000</div>
+        <div>bytes_write Δ</div>
+        <div class="s">Serial bus · stepper traffic</div>
+      </div>
+      <div class="ch">
+        <div class="n">1.000</div>
+        <div>mcu_awake Δ</div>
+        <div class="s">CPU scheduling · motion wake</div>
+      </div>
+      <div class="ch">
+        <div class="n dim">0.456</div>
+        <div>nozzle_temp Δ</div>
+        <div class="s">Thermal · airflow cooling</div>
+      </div>
+    </div>
+    <p>Non-acoustic upper bound: 4.16 bits/observation across 16 telemetry quantities. The session budget composes across channels, and only covers channels whose capacity has been measured.</p>
+  </section>
+
+  <section>
+    <h2>Cite</h2>
+    <pre class="cite">Hill, J. T. (2026). Covert Channels in Embodied Agent Systems:
+Characterization, Discovery, and Defense on a Consumer 3D Printer.
+EPAGOGE LLC. https://epagoge.github.io/papers/covert-channels/</pre>
+    <div class="actions">
+      <a class="btn primary" href="covert_channels.pdf">Download PDF</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  J. T. Hill · EPAGOGE LLC · August 2026 · This page does not replace the dual-stream report at the site root.
+</footer>
+</body>
+</html>

@@ -10,7 +10,12 @@ Live: https://epagoge.github.io/papers/
   paper at `docs/grounded-dual-stream-at-scale.pdf`.
   Weights fixed, perception stream severed: held-out authored-token accuracy
   falls 0.9503 to 0.3756, so the grounding lives in the system rather than
-  in the weights.
+  in the weights. Live: https://epagoge.github.io/papers/
+
+- **Covert Channels in Embodied Agent Systems** — `docs/covert-channels/`,
+  own layout (not the root page). Paper at
+  `docs/covert-channels/covert_channels.pdf`.
+  Live: https://epagoge.github.io/papers/covert-channels/
 
 ## Layout
 
