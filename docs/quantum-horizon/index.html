@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>From Entanglement Horizons to Certified Many-Body Computation &amp; Fault-Tolerant Co-Processing — EPAGOGE Research</title>
-  <meta name="description" content="Single-CPU #![no_std] Rust fault-tolerant T-gate compilation (-42.7% across 29 Feynman circuits in 509.6 ms), zero-truncation ab initio FCIDUMP Joint P+Q+G certification (38 MB RAM for 72-SO [Fe4S4]; 0.73% on 152-SO LLDUC FeMoCo), and DOE Genesis Q 204-LQ qLDPC burst decoding." />
+  <title>From Entanglement Horizons to Certified Many-Body Computation, Fault-Tolerant Co-Processing, and the Universal Shtuka Positivity Functor — EPAGOGE Research</title>
+  <meta name="description" content="Single-CPU #![no_std] Rust fault-tolerant T-gate compilation (-49.1% across 29 Feynman circuits via Rank-6 PG(5,2)+RM(2,6)*), zero-truncation ab initio FCIDUMP PST-LP certification (3.4 MB / 1.78 s for 72-SO [Fe4S4]; +12.88 Ha / 0.34% on 152-SO LLDUC FeMoCo), DOE Genesis Q 204-LQ qLDPC, and 5-Step Universal ShtukaKernel across Primes, PDEs, Quantum &amp; Beliefs." />
 
   <!-- Open Graph / LinkedIn / Slack -->
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="EPAGOGE Research" />
   <meta property="og:title" content="One CPU Core. Zero Integrals Dropped. Certified Quantum Bounds." />
-  <meta property="og:description" content="EPAGOGE Research December 2026 Monograph: -42.7% Feynman T-gates in 0.51s, 38 MB 72-SO [Fe4S4] Joint P+Q+G (vs. 1.8 TB SDP), and +4.03 Ha certified lift on 152-SO LLDUC FeMoCo in 32.8s." />
+  <meta property="og:description" content="EPAGOGE Research Dec 2026 Monograph (12 pp): -49.1% Feynman T-gates, 72-SO [Fe4S4] in 3.4 MB / 1.78s (vs. 1.8 TB SDP), +12.88 Ha / 0.34% on 152-SO FeMoCo, and 5-Step Universal ShtukaKernel." />
   <meta property="og:url" content="https://epagoge.github.io/papers/quantum-horizon/" />
   <meta property="og:image" content="https://epagoge.github.io/papers/quantum-horizon/og-card-1200x630.png" />
   <meta property="og:image:width" content="1200" />
@@ -19,7 +19,7 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="One CPU Core. Zero Integrals Dropped. Certified Quantum Bounds." />
-  <meta name="twitter:description" content="Single-CPU #![no_std] Rust monograph: -42.7% Feynman T-gates in 0.51s, 38 MB 72-SO [Fe4S4] Joint P+Q+G, and 152-SO FeMoCo certified within 0.73% of M=8000 DMRG." />
+  <meta name="twitter:description" content="Single-CPU #![no_std] Rust monograph (12 pp): -49.1% Feynman T-gates, 72-SO [Fe4S4] in 3.4 MB / 1.78s, +12.88 Ha / 0.34% on 152-SO FeMoCo, and 5-Step Universal ShtukaKernel." />
   <meta name="twitter:image" content="https://epagoge.github.io/papers/quantum-horizon/og-card-1200x630.png" />
 
   <link rel="icon" type="image/png" href="../favicon.png" />
@@ -304,57 +304,60 @@
       </a>
       <div class="nav-links">
         <a class="btn" href="#benchmarks">Benchmarks</a>
+        <a class="btn" href="#shtuka">ShtukaKernel</a>
         <a class="btn" href="#citation">BibTeX</a>
-        <a class="btn primary" href="EPAGOGE_Quantum_Horizon_Ring0_Paper_Dec2026.pdf">Download PDF (9 pp)</a>
+        <a class="btn primary" href="EPAGOGE_Quantum_Horizon_Ring0_Paper_Dec2026.pdf">Download PDF (12 pp)</a>
       </div>
     </div>
   </header>
 
   <main>
     <div class="eyebrow">Technical Monograph · December 2026 · Patent Pending</div>
-    <h1>From Entanglement Horizons to Certified Many-Body Computation and Fault-Tolerant Co-Processing</h1>
-    <p class="sub">Modular Closure, Analytic Kondo-Unscreening Laws, Strassen Tripod Wick Atlases, Joint P+Q+G Positivity Duals, and External Genesis Q / QBI / Feynman Benchmarks</p>
+    <h1>From Entanglement Horizons to Certified Many-Body Computation, Fault-Tolerant Co-Processing, and the Universal Shtuka Positivity Functor</h1>
+    <p class="sub">Modular Closure, Analytic Kondo Laws, Strassen Tripod Atlases, Joint P+Q+G / Theta-Positivity Duals, and Cross-Domain Benchmarks</p>
 
     <div class="meta-row">
       <span><strong>Author:</strong> Justin T Hill (EPAGOGE Research)</span>
-      <span><strong>Runtime:</strong> Zero-<code>unsafe</code> <code>#![no_std]</code> Rust (<code>ide-kai</code>, 276/276 tests)</span>
-      <span><strong>Status:</strong> Patent Pending · 9-Page Monograph</span>
+      <span><strong>Runtime:</strong> Zero-<code>unsafe</code> <code>#![no_std]</code> Rust (<code>ide-kai</code>, 278/278 tests)</span>
+      <span><strong>Status:</strong> Patent Pending · 12-Page Monograph</span>
     </div>
 
     <div class="cta-row">
-      <a class="btn primary" href="EPAGOGE_Quantum_Horizon_Ring0_Paper_Dec2026.pdf">Read Full Monograph (PDF)</a>
+      <a class="btn primary" href="EPAGOGE_Quantum_Horizon_Ring0_Paper_Dec2026.pdf">Read Full Monograph (12 pp PDF)</a>
       <a class="btn" href="#benchmarks">Jump to Benchmarks</a>
+      <a class="btn" href="#shtuka">5-Step ShtukaKernel</a>
       <a class="btn" href="../">All EPAGOGE Papers</a>
     </div>
 
     <div class="hero-frame">
-      <img src="EPAGOGE_X_Research_Chart.png" alt="Single-CPU Feynman OpenQASM 2.0 and Zero-Truncation Ab Initio FCIDUMP Certified Brackets" />
+      <img src="EPAGOGE_X_Research_Chart.png" alt="Universal Shtuka Positivity: Feynman OpenQASM 2.0 and Zero-Truncation Ab Initio FCIDUMP Certified Brackets" />
     </div>
 
     <div class="kpi-grid">
       <div class="kpi">
-        <div class="kpi-val accent">&minus;42.7%</div>
-        <div class="kpi-label">Pure-unitary T-gate reduction across all 29 <strong>meamy/feynman</strong> circuits in <strong>509.6 ms</strong> (<code>mod5_4</code>: 28&rarr;7 in 20 &mu;s).</div>
+        <div class="kpi-val accent">&minus;49.1%</div>
+        <div class="kpi-label">Pure-unitary T-gate reduction across all 29 <strong>meamy/feynman</strong> circuits via Rank-6 PG(5,2)+RM(2,6)* (<code>mod5_4</code>: 28&rarr;7 in 0.14 ms; &minus;57.1% w/ |0&rang;-prep).</div>
       </div>
       <div class="kpi">
-        <div class="kpi-val sage">38 MB RAM</div>
-        <div class="kpi-label">Full 72-spin-orbital <strong>[Fe<sub>4</sub>S<sub>4</sub>]</strong> Joint P+Q+G certified to <strong>&plusmn;16.91 mHa/SO</strong> on 1 CPU (vs. ~1.8 TB interior-point SDP).</div>
+        <div class="kpi-val sage">3.4 MB · 1.78 s</div>
+        <div class="kpi-label">Full 72-spin-orbital <strong>[Fe<sub>4</sub>S<sub>4</sub>]</strong> PST-LP Joint P+Q+G certified to <strong>&plusmn;12.96 mHa/SO</strong> on 1 CPU (vs. ~1.8 TB interior-point SDP).</div>
       </div>
       <div class="kpi">
-        <div class="kpi-val accent">+4.03 Ha</div>
-        <div class="kpi-label">Certified lower-bound lift on 4.28M-integral 152-SO <strong>LLDUC FeMoCo</strong> in <strong>32.8 s</strong> (0.73% relative half-width enclosing M=8000 DMRG).</div>
+        <div class="kpi-val accent">+12.88 Ha</div>
+        <div class="kpi-label">Certified lower-bound lift on 4.28M-integral 152-SO <strong>LLDUC FeMoCo</strong> in <strong>25.2–54.3 s</strong> (76.7% closed, 0.34% relative width enclosing M=8000 DMRG).</div>
       </div>
       <div class="kpi">
-        <div class="kpi-val">12.60&times;</div>
-        <div class="kpi-label">Fewer physical qubits for 204 logical qubits (4,896 Gross qLDPC vs. 61,705 surface code) with <strong>144/144</strong> burst rescue @ 23.2 &mu;s/pkt.</div>
+        <div class="kpi-val">10.7&times;–20.5&times;</div>
+        <div class="kpi-label"><strong>5-Step ShtukaKernel</strong> error gain vs. discrete snapping across Primes, Burgers Shock PDE, Quantum Rung Horizons &amp; World-Model Beliefs in 245.9 ms.</div>
       </div>
     </div>
 
     <section id="abstract">
       <h2>Abstract</h2>
-      <p>This monograph reports four linked advances connecting entanglement-horizon physics with bare-metal fault-tolerant quantum co-processing and machine-certified electronic structure. First, on <em>L</em> = 16, 24, 32 doped Hubbard ladders, we prove an exact Hilbert–Schmidt Pythagorean residual decomposition, accelerate MPS entanglement-Hamiltonian fitting by 13.8&times;–17.6&times; at 10<sup>&minus;13</sup> parity, and derive the parameter-free Kondo-unscreening law <em>t</em><sub>&perp;</sub><sup>*</sup> = &frac12;&radic;(<em>J</em><sub>leg</sub>(<em>U</em> + <em>J</em><sub>leg</sub>)) matching <em>L</em> = 32 DMRG to +1.1%.</p>
-      <p>Second, inside our zero-<code>unsafe</code>, <code>#![no_std]</code> Rust Ring-0 kernel (<code>ide-kai</code>, 276/276 unit tests), we introduce factored SoA-SIMD + SMP Strassen Tripod Wick atlases achieving 62.0&times; live speedup on 152-qubit Lee FeMoCo (247.4 ms; 128 dressed states at &minus;248.4000 Ha) alongside a full DOE Quantum Genesis Q (<code>DE-FOA-0003657</code>) 204-logical-qubit qLDPC stress trial uncovering a sharp geometric-vs-algebraic rare-event burst dichotomy.</p>
-      <p>Third, head-to-head single-CPU verification on two external public suites demonstrates: (i) active Heisenberg Clifford evaporation + projective 15-point PG(3,2) Reed–Muller parity collapse compressing all 29 <code>meamy/feynman</code> OpenQASM 2.0 circuits from 42,385 &rarr; 24,277 pure-unitary T-gates (&minus;42.7%; &minus;56.8% w/ |0&rang;-prep) in 509.6 ms; and (ii) a matrix-free Moreau–Yosida eliminated-<em>P</em> MFISTA Joint <em>P</em>+<em>Q</em>+<em>G</em> / ZW-FPQG positivity-cone dual with 16&times; spin-Hadamard &amp; spatial-parity block diagonalization certifying zero-truncation public iron-sulfur and 152-SO nitrogenase <code>FCIDUMP</code> Hamiltonians on one laptop CPU core.</p>
+      <p>This 12-page monograph reports five linked advances connecting entanglement-horizon physics with bare-metal fault-tolerant quantum co-processing, machine-certified electronic structure, and a substrate-agnostic geometric positivity functor. First, on <em>L</em> = 16, 24, 32 doped Hubbard ladders, we prove an exact Hilbert–Schmidt Pythagorean residual decomposition, accelerate MPS entanglement-Hamiltonian fitting by 13.8&times;–17.6&times; at 10<sup>&minus;13</sup> parity, and derive the parameter-free Kondo-unscreening law <em>t</em><sub>&perp;</sub><sup>*</sup> = &frac12;&radic;(<em>J</em><sub>leg</sub>(<em>U</em> + <em>J</em><sub>leg</sub>)) matching <em>L</em> = 32 DMRG to +1.1%.</p>
+      <p>Second, inside our zero-<code>unsafe</code>, <code>#![no_std]</code> Rust Ring-0 kernel (<code>ide-kai</code>, 278/278 unit tests, Bench 1–11), we introduce factored SoA-SIMD + SMP Strassen Tripod Wick atlases achieving 62.0&times; live speedup on 152-qubit Lee FeMoCo (247.4 ms; 128 dressed states at &minus;248.4000 Ha) alongside a DOE Quantum Genesis Q (<code>DE-FOA-0003657</code>) 204-logical-qubit qLDPC stress trial (4,896 physical qubits = 12.60&times; fewer than surface codes; 144/144 burst rescue @ 23.2 &mu;s/packet).</p>
+      <p>Third, head-to-head single-CPU verification on two external public suites demonstrates: (i) active Heisenberg Clifford evaporation + exhaustive Rank-6 <code>PG(5,2)</code> &amp; <code>RM(2,6)*</code> Reed–Muller parity collapse compressing all 29 <code>meamy/feynman</code> OpenQASM 2.0 circuits from 42,385 &rarr; 21,553 pure-unitary T-gates (&minus;49.1%; 18,175 = &minus;57.1% w/ |0&rang;-prep); and (ii) our <strong>Plato–Shtuka Theta-Positivity (PST-LP)</strong> solver—combining Spin-Casimir <em>S</em><sup>2</sup>, Stepanov non-spectrahedral integer-gap cuts (<em>S<sub>T</sub></em> &minus; <em>k</em>)(<em>S<sub>T</sub></em> &minus; <em>k</em> &minus; 1) &ge; 0, <em>O</em>(<em>N</em><sup>3</sup>) Frank–Wolfe <code>CF+SC-CCCD</code>, Moreau–Yosida eliminated-<em>P</em> <code>MFISTA</code> Joint <em>P</em>+<em>Q</em>+<em>G</em>, and 2-step <code>MR-CIPSI</code>—certifying zero-truncation iron-sulfur and 152-SO nitrogenase <code>FCIDUMP</code> Hamiltonians on one laptop CPU core.</p>
+      <p>Fourth, we distill all components into a standalone <strong>5-Step Universal Geometric Functor (<code>ShtukaKernel</code>)</strong>—Behrend/Sidon spherical lift, Plato–Howe Theta-kernel horizon gauge, zero-sum Shtuka parallel transport, quadratic spectral-gap integer exclusion, and iterative orthogonal Jacobi–AGM holonomy-leg folding (Slope 2 &rarr; 1 + &epsilon; under polylogarithmic horizon growth)—verified side-by-side in 245.9 ms across primes/zeros, Burgers shock PDEs, quantum rung-singlet horizons, and grounded world-model belief transport.</p>
     </section>
 
     <section id="benchmarks">
@@ -368,34 +371,42 @@
               <th>Scale</th>
               <th>Certified Bracket [E<sub>lower</sub>, E<sub>upper</sub>]</th>
               <th>Lower-Bound Lift</th>
-              <th>M=8000 DMRG (Z. Li PRL '25)</th>
+              <th>M=8000 DMRG / FCI</th>
               <th>Half-Width &amp; 1-CPU Time</th>
             </tr>
           </thead>
           <tbody>
             <tr>
+              <td><strong>4-orb H<sub>4</sub></strong> (non-Coulomb)</td>
+              <td class="mono">8 SO · 49 ints</td>
+              <td class="mono"><strong>[&minus;2.755540, &minus;2.720980] Ha</strong></td>
+              <td class="mono"><span class="tag warm">+251.4 mHa (87.9%)</span></td>
+              <td class="mono">&minus;2.720980 Ha (FCI)</td>
+              <td class="mono"><span class="tag">&plusmn;2.16 mHa/SO</span> (0.12 s)</td>
+            </tr>
+            <tr>
               <td><strong>[Fe<sub>2</sub>S<sub>2</sub>(SCH<sub>3</sub>)<sub>4</sub>]<sup>2&minus;</sup></strong></td>
               <td class="mono">40 SO · 22,155 ints</td>
-              <td class="mono"><strong>[&minus;117.146053, &minus;116.559254] Ha</strong></td>
-              <td class="mono"><span class="tag warm">+1.274 Ha (70.3%)</span></td>
-              <td class="mono">&minus;116.605609 Ha</td>
-              <td class="mono"><span class="tag">&plusmn;7.33 mHa/SO</span> (109.7 s)</td>
+              <td class="mono"><strong>[&minus;117.063889, &minus;116.559254] Ha</strong></td>
+              <td class="mono"><span class="tag warm">+1.356 Ha (74.7%)</span></td>
+              <td class="mono">&minus;116.605609 Ha (PRL '25)</td>
+              <td class="mono"><span class="tag">&plusmn;6.31 mHa/SO</span> (0.22%)</td>
             </tr>
             <tr>
               <td><strong>[Fe<sub>4</sub>S<sub>4</sub>(SCH<sub>3</sub>)<sub>4</sub>]<sup>2&minus;</sup></strong></td>
               <td class="mono">72 SO · 222,111 ints</td>
-              <td class="mono"><strong>[&minus;329.551774, &minus;327.117314] Ha</strong></td>
-              <td class="mono"><span class="tag warm">+2.252 Ha · 38 MB</span></td>
-              <td class="mono">&minus;327.239637 Ha</td>
-              <td class="mono"><span class="tag">&plusmn;16.91 mHa/SO</span> (644.1 s)</td>
+              <td class="mono"><strong>[&minus;328.982906, &minus;327.117314] Ha</strong></td>
+              <td class="mono"><span class="tag warm">+2.821 Ha (61.8% · 3.4 MB)</span></td>
+              <td class="mono">&minus;327.239637 Ha (PRL '25)</td>
+              <td class="mono"><span class="tag">&plusmn;12.96 mHa/SO</span> (1.78 s)</td>
             </tr>
             <tr>
               <td><strong>LLDUC FeMoCo CAS(113e, 76o)</strong></td>
               <td class="mono">152 SO · 4.28M ints</td>
-              <td class="mono"><strong>[&minus;1131.956415, &minus;1115.562397] Ha</strong></td>
-              <td class="mono"><span class="tag warm">+4.032 Ha (ZW-FPQG)</span></td>
-              <td class="mono">&minus;1119.194988 Ha</td>
-              <td class="mono"><span class="tag">&plusmn;53.93 mHa/SO (0.73%)</span> (32.8 s dual)</td>
+              <td class="mono"><strong>[&minus;1123.111748, &minus;1115.562397] Ha</strong></td>
+              <td class="mono"><span class="tag warm">+12.877 Ha (76.7% closed)</span></td>
+              <td class="mono">&minus;1119.194988 Ha (PRL '25)</td>
+              <td class="mono"><span class="tag">&plusmn;24.83 mHa/SO (0.337%)</span> (25.2–54.3 s)</td>
             </tr>
           </tbody>
         </table>
@@ -409,8 +420,8 @@
               <th>Qubits / Raw Gates</th>
               <th>Raw T</th>
               <th>PyZX / TKET</th>
-              <th>ide-kai Pure Unitary T (|0&rang;-Prep)</th>
-              <th>1-CPU Time</th>
+              <th>ide-kai PG(5,2)+RM(2,6)* Unitary T</th>
+              <th>Notes</th>
             </tr>
           </thead>
           <tbody>
@@ -419,40 +430,105 @@
               <td class="mono">5q / 63</td>
               <td class="mono">28</td>
               <td class="mono">8 / 16</td>
-              <td class="mono"><strong>7 (&minus;75.0%)</strong> (6 w/ |0&rang;) <span class="tag warm">ties TODD</span></td>
-              <td class="mono"><strong>0.020 ms</strong></td>
+              <td class="mono"><strong>7 (&minus;75.0%)</strong> (3 w/ |0&rang;-prep) <span class="tag warm">ties TODD</span></td>
+              <td class="mono"><strong>0.14 ms</strong></td>
             </tr>
             <tr>
-              <td class="mono"><strong>vbe_adder_3</strong></td>
+              <td class="mono"><strong>vbe_adder_3</strong> (exact 1024&times;1024 &lt;10<sup>&minus;11</sup>)</td>
               <td class="mono">10q / 150</td>
               <td class="mono">70</td>
               <td class="mono">24</td>
-              <td class="mono"><strong>24 (&minus;65.7%)</strong> (19 w/ |0&rang;)</td>
-              <td class="mono"><strong>0.027 ms</strong></td>
+              <td class="mono"><strong>24 (&minus;65.7%)</strong></td>
+              <td class="mono">10q exact unitary</td>
             </tr>
             <tr>
               <td class="mono"><strong>adder_8</strong></td>
               <td class="mono">24q / 900</td>
               <td class="mono">399</td>
               <td class="mono">173–215</td>
-              <td class="mono"><strong>168 (&minus;57.9%)</strong> (128 w/ |0&rang;)</td>
-              <td class="mono"><strong>6.18 ms</strong></td>
+              <td class="mono"><strong>166 (&minus;58.4%)</strong></td>
+              <td class="mono">8-bit ripple adder</td>
+            </tr>
+            <tr>
+              <td class="mono"><strong>gf2^4_mult</strong></td>
+              <td class="mono">12q</td>
+              <td class="mono">112</td>
+              <td class="mono">—</td>
+              <td class="mono"><strong>48 (&minus;57.1%)</strong></td>
+              <td class="mono">GF(2<sup>4</sup>) multiplier</td>
+            </tr>
+            <tr>
+              <td class="mono"><strong>gf2^16_mult</strong></td>
+              <td class="mono">48q</td>
+              <td class="mono">1,792</td>
+              <td class="mono">—</td>
+              <td class="mono"><strong>841 (&minus;53.1%)</strong></td>
+              <td class="mono">GF(2<sup>16</sup>) multiplier</td>
             </tr>
             <tr>
               <td class="mono"><strong>gf2^64_mult</strong></td>
               <td class="mono">192q / 70,075</td>
               <td class="mono">28,672</td>
               <td class="mono">16,448–28,672</td>
-              <td class="mono"><strong>16,448 (&minus;42.6%)</strong> (12,288 w/ |0&rang;)</td>
-              <td class="mono"><strong>429.1 ms</strong></td>
+              <td class="mono"><strong>14,720 (&minus;48.7%)</strong></td>
+              <td class="mono">192q benchmark</td>
             </tr>
             <tr>
               <td class="mono"><strong>All 29 Standard Feynman Circuits</strong></td>
               <td class="mono">up to 192q</td>
               <td class="mono"><strong>42,385</strong></td>
               <td class="mono">~24,500–29,800</td>
-              <td class="mono"><strong>24,277 (&minus;42.7%)</strong> (<strong>18,301 = &minus;56.8%</strong>)</td>
-              <td class="mono"><strong>509.6 ms total</strong></td>
+              <td class="mono"><strong>21,553 (&minus;49.1%)</strong> (<strong>18,175 = &minus;57.1%</strong> w/ |0&rang;)</td>
+              <td class="mono">Rank-6 PG(5,2)+RM(2,6)*</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="shtuka">
+      <h2>Universal 5-Step Geometric Functor (<code>ShtukaKernel</code>, Bench 11)</h2>
+      <p>Executed identically across all four domains in <strong>245.9 ms</strong> total on one CPU core: (1) Behrend–Sidon non-carry spherical lift (<code>6.5e-16</code> carry leak), (2) Plato–Howe Theta-kernel horizon gauge (<code>99.8%</code> bath capture), (3) zero-sum Shtuka parallel transport isolating singularity legs, (4) quadratic spectral-gap integer exclusion <code>(S_T - k)(S_T - k - 1) &ge; 0</code> without discrete snapping, and (5) iterative orthogonal Jacobi–AGM holonomy-leg folding (Slope 2 &rarr; 1 + &epsilon; under polylogarithmic horizon growth <code>(1 + ln d)^2</code>).</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Domain (Bench 11 · 245.9 ms Total)</th>
+              <th>Full ShtukaKernel (4-Step)</th>
+              <th>Step-5 Tower (L = 0 &rarr; 3)</th>
+              <th>Ablations (EarlySnap / Step=0 / ContPSD)</th>
+              <th>Structural Separation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Primes &amp; Zeros</strong> (Weil N=32 &amp; Sieve [100,131])</td>
+              <td class="mono">&lambda;<sub>min</sub> = +0.0907 (L<sub>1</sub>=0); err 0.3413</td>
+              <td class="mono">Slope <strong>2.000 &rarr; 1.075</strong> (polylog)</td>
+              <td class="mono">EarlySnap: 3.1657 (<span class="tag warm">9.28&times; worse</span>)</td>
+              <td class="mono">Reyssat 2+3<sup>10</sup>&middot;109=23<sup>5</sup>: 3<sup>10</sup> zero-ramification</td>
+            </tr>
+            <tr>
+              <td><strong>2. 1D Burgers Shock PDE</strong> (N=24, Q<sub>shock</sub>=6)</td>
+              <td class="mono">RMSE 0.06115; Sidon 6.53e-16</td>
+              <td class="mono">Shock leg 8.172 &rarr; 0.776 (<span class="tag">10.5&times;</span>)</td>
+              <td class="mono">EarlySnap: 1.2555 (<span class="tag warm">20.5&times; worse</span>)</td>
+              <td class="mono">99.78% Theta capture (R=4); 8.11&times; shock cut</td>
+            </tr>
+            <tr>
+              <td><strong>3. Quantum Rung-Singlet</strong> (8-mode, FCI=&minus;7.0826)</td>
+              <td class="mono">&minus;8.4874 Ha (Weyl 3.1e-14)</td>
+              <td class="mono">&minus;8.4874 &rarr; &minus;7.8913 Ha (<span class="tag">+0.596 Ha</span>)</td>
+              <td class="mono">Step=0: &minus;15.6408; ContPSD: &minus;9.4661</td>
+              <td class="mono"><strong>9.64&times;</strong> Kramers mid-rung leg (0.721 vs 0.075)</td>
+            </tr>
+            <tr>
+              <td><strong>4. World-Model Beliefs</strong> (N=18 nonergodic)</td>
+              <td class="mono">Belief RMSE 0.04341 (viol=0.00)</td>
+              <td class="mono">RMSE 0.04341 &rarr; <strong>0.02741</strong></td>
+              <td class="mono">EarlySnap: 0.29315 (<span class="tag warm">10.7&times; worse</span>)</td>
+              <td class="mono">ContPSD violates gap (0.6857)</td>
             </tr>
           </tbody>
         </table>
@@ -462,7 +538,7 @@
     <section id="citation">
       <h2>Citation</h2>
       <pre><button class="copy-btn" onclick="navigator.clipboard.writeText(document.getElementById('bib').innerText);this.innerText='Copied!';setTimeout(()=>this.innerText='Copy BibTeX',1500)">Copy BibTeX</button><code id="bib">@article{hill2026epagoge_quantum_horizon,
-  title   = {From Entanglement Horizons to Certified Many-Body Computation and Fault-Tolerant Co-Processing: Modular Closure, Analytic Kondo-Unscreening Laws, Strassen Tripod Wick Atlases, Joint P+Q+G Positivity Duals, and External Genesis Q / QBI / Feynman Benchmarks},
+  title   = {From Entanglement Horizons to Certified Many-Body Computation, Fault-Tolerant Co-Processing, and the Universal Shtuka Positivity Functor: Modular Closure, Analytic Kondo Laws, Strassen Tripod Atlases, Joint P+Q+G / Theta-Positivity Duals, and Cross-Domain Benchmarks},
   author  = {Hill, Justin T},
   journal = {EPAGOGE Research Technical Preprint},
   year    = {2026},
