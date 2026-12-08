@@ -6,6 +6,16 @@ Live: https://epagoge.github.io/papers/
 
 ## Contents
 
+- **From Entanglement Horizons to Certified Many-Body Computation and Fault-Tolerant Co-Processing** — `docs/quantum-horizon/`,
+  paper at `docs/quantum-horizon/EPAGOGE_Quantum_Horizon_Ring0_Paper_Dec2026.pdf`.
+  Single-CPU zero-`unsafe` `#![no_std]` Rust (`ide-kai`, 276/276 tests): `-42.7%`
+  pure-unitary T-gates across 29 public `meamy/feynman` circuits in `509.6 ms`
+  (`mod5_4`: `28 -> 7` in `20 us`), zero-truncation ab initio `FCIDUMP` Joint
+  `P+Q+G` certification (`38 MB` RAM for `72`-SO `[Fe4S4]`, `+4.03 Ha` lift /
+  `0.73%` on `152`-SO `LLDUC FeMoCo` in `32.8 s`), and `204`-LQ Gross qLDPC
+  burst decoding (`12.6x` fewer qubits, `144/144` burst rescue @ `23.2 us/pkt`).
+  Live: https://epagoge.github.io/papers/quantum-horizon/
+
 - **Grounded Dual-Stream World Models at Scale** — `docs/index.html`,
   paper at `docs/grounded-dual-stream-at-scale.pdf`.
   Weights fixed, perception stream severed: held-out authored-token accuracy
